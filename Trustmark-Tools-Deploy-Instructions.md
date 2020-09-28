@@ -35,8 +35,8 @@ If you are unfamiliar with git or you would prefer not to use git, then you can 
 > **TIP**: From this point onward, these instructions will assume that your local copy of the Trustmark Tools Deployer is in a directory named ``trustmark-tools-deploy``. If your deployer location is different from this, then you will need to adjust your actions accordingly for each step.
 
 ### Step 3: Configure each tool you are deploying if necessary by editing files found within the respective directories for each tool ``trustmark-tools-deploy/tpat`` and ``trustmark-tools-deploy/tat``. 
- * [How to Configure the TPAT]
- * [How to Configure the TAT]
+ * [How to Configure the TPAT](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/wiki/How-to-Configure-the-TPAT)
+ * [How to Configure the TAT](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/wiki/How-to-Configure-the-TAT)
 
 ### Step 4: Build Your TAT Docker Image
 

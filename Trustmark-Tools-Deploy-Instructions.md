@@ -38,15 +38,15 @@ If you are unfamiliar with git or you would prefer not to use git, then you can 
  * [How to Configure the TPAT](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/wiki/How-to-Configure-the-TPAT)
  * [How to Configure the TAT](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/wiki/How-to-Configure-the-TAT)
 
-### Step 4: Build Your TAT Docker Image
+### Step 4: Build Your Trustmark Tools Docker Images
 
 In a terminal window on your local machine, go into your ``trustmark-tools-deploy`` directory and run ``docker-compose build``.
 
-> **TIP**: This step and the following step assume that you are NOT familiar with the Docker Compose command-line interface (CLI). Docker Compose is a powerful tool with many advanced capabilities that are beyond the scope of this tutorial, and for certain advanced TAT deployment scenarios, you may need to use Docker Compose in a more sophisticated manner. To see a complete list of Docker Compose CLI options, run ``docker-compose --help`` in your terminal window. For a more detailed overview of the Docker Compose CLI, see [https://docs.docker.com/compose/reference/overview/](https://docs.docker.com/compose/reference/overview/).
+> **TIP**: This step and the following step assume that you are NOT familiar with the Docker Compose command-line interface (CLI). Docker Compose is a powerful tool with many advanced capabilities that are beyond the scope of this tutorial, and for certain advanced deployment scenarios, you may need to use Docker Compose in a more sophisticated manner. To see a complete list of Docker Compose CLI options, run ``docker-compose --help`` in your terminal window. For a more detailed overview of the Docker Compose CLI, see [https://docs.docker.com/compose/reference/overview/](https://docs.docker.com/compose/reference/overview/).
 
-### Step 5: Start Your TAT Docker Image
+### Step 5: Start Your Docker Images
 
-After ``docker-compose build`` has finished, you can start all Trustmark Tools using the Docker Compose CLI by running ``docker-compose up``; you can also start individual tools by specifying them as an additional parameter such as ``docker-compose up tpat``. If you run this command exactly as shown, then your terminal window will display the contents of all of your tools system log file as it runs. On most systems, the tools takes approximately 60-90 seconds to start up. 
+After ``docker-compose build`` has finished, you can start all Trustmark Tools using the Docker Compose CLI by running ``docker-compose up``; you can also start individual tools by specifying them as an additional parameter such as ``docker-compose up tpat``. If you run this command as shown, then your terminal window will display the contents of all of your tools system log file as it runs. On most systems, the tools takes approximately 60-90 seconds to start up. 
 
 At this point, you should be able to navigate to the tools URLs in a Web browser and login using the username and password that you set in Step 3 of this tutorial.
 

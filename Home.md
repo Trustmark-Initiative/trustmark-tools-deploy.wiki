@@ -52,7 +52,7 @@ At this point, you should be able to navigate to the tools URLs in a Web browser
 
 > **TIP**: If you are using a default deployer on a test system, the following two URLs should work for the tools:
 >  * [TPAT](http://localhost:8080/tpat)
->  * [TAT](http://localhost::8081/tat)
+>  * [TAT](http://localhost:8081/tat)
 
 > **TIP**: If you started your TAT Docker Image by running ``docker-compose up`` as indicated above, then you should be able to shut down the TAT Docker Image by pressing ``Ctrl+c`` in the terminal window.
 

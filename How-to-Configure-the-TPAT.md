@@ -45,7 +45,7 @@ If you plan to host the TPAT at a URL that DOES NOT include the path ``/tpat/`` 
     COPY ./images/banner.png /usr/local/tomcat/webapps/tpat/assets/tmi-header-6c6f1a43dfc14aaab266274bdaac780b.png
     COPY ./images/favicon.ico /usr/local/tomcat/webapps/tpat/
 
-### Step 5: Set Your TPAT's Custom Banner Image and Favicon if Desired
+### Set Your TPAT's Custom Banner Image and Favicon if Desired
 
 You may wish to configure your TPAT with a custom banner image and/or a custom [Favicon](https://en.wikipedia.org/wiki/Favicon). To do this, go into your ``trustmark-tools-deploy/tpat`` directory, find the ``images`` subdirectory, and replace the files in that directory named ``banner.png`` and/or ``favicon.ico`` with files containing a banner image and/or a Favicon that are suitable for your organization.
 

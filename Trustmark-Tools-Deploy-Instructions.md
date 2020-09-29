@@ -12,7 +12,7 @@ TPAT source code is available at [https://github.com/Trustmark-Initiative/tpat](
 
 TAT is open source software that supports performing assessments with the _trustmark framework_. It was developed by the [Georgia Tech Research Institute (GTRI)](https://gtri.gatech.edu/) under the [Trustmark Initiative](https://trustmarkinitiative.org/). Using TAT, you can assess organizations against the requirements within TIPs and TDs that have been published in a Trust Policy Authoring Tool (TPAT).  
 
-TAT source code is available at [https://github.com/Trustmark-Initiative/TAT](https://github.com/Trustmark-Initiative/tat), and TAT user documentation is available at [https://github.com/Trustmark-Initiative/TAT/wiki](https://github.com/Trustmark-Initiative/tat/wiki).
+TAT source code is available at [https://github.com/Trustmark-Initiative/tat](https://github.com/Trustmark-Initiative/tat), and TAT user documentation is available at [https://github.com/Trustmark-Initiative/tat/wiki](https://github.com/Trustmark-Initiative/tat/wiki).
 
 ## How do I deploy the Trustmark Tools using the Trustmark Tools Deployer?
 

@@ -28,7 +28,7 @@ If Docker Compose is not already installed on your system, then you must install
 
 ### Step 2: Download the Trustmark Tools Deployer onto Your System
 
-If you are comfortable using [git](https://git-scm.com/), you can clone a copy of the TAT Deployer onto your system from its GitHub repository [here](https://github.com/Trustmark-Initiative/trustmark-tools-deploy).
+If you are comfortable using [git](https://git-scm.com/), you can clone a copy of the Trustmark Tools Deployer onto your system from its GitHub repository [here](https://github.com/Trustmark-Initiative/trustmark-tools-deploy).
 
 If you are unfamiliar with git or you would prefer not to use git, then you can download the deployer as a ZIP archive. Simply go to [https://github.com/Trustmark-Initiative/trustmark-tools-deploy/archive/master.zip](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/archive/master.zip) and unzip the downloaded file into a suitable location on your local filesystem.
 

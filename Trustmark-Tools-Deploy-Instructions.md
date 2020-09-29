@@ -2,17 +2,17 @@ Welcome to the Trustmark Tools Deployer Tutorial!
 
 This tutorial contains basic instructions on how to use the _Trustmark Tools Deployer_ to deploy a _Trust Policy Authoring Tool_ (TPAT) and a _Trustmark Assessment Tool_ (TAT) in a virtualized container using [Docker](https://www.docker.com/).
 
-## What is TPAT?
+## What is the TPAT?
 
 TPAT is open source software that supports the _trustmark framework_. It was developed by the [Georgia Tech Research Institute (GTRI)](https://gtri.gatech.edu/) under the [Trustmark Initiative](https://trustmarkinitiative.org/). Using TPAT, you can develop and publish information sharing trust policies that conform to the [Trustmark Framework Technical Specification](https://trustmarkinitiative.org/specifications/trustmark-framework/).
 
 TPAT source code is available at [https://github.com/Trustmark-Initiative/tpat](https://github.com/Trustmark-Initiative/tpat), and TPAT user documentation is available at [https://github.com/Trustmark-Initiative/tpat/wiki](https://github.com/Trustmark-Initiative/tpat/wiki).
 
-## What is TAT?
+## What is the TAT?
 
 TAT is open source software that supports performing assessments with the _trustmark framework_. It was developed by the [Georgia Tech Research Institute (GTRI)](https://gtri.gatech.edu/) under the [Trustmark Initiative](https://trustmarkinitiative.org/). Using TAT, you can assess organizations against the requirements within TIPs and TDs that have been published in a Trust Policy Authoring Tool (TPAT).  
 
-TAT source code is available at [https://github.com/Trustmark-Initiative/TAT](https://github.com/Trustmark-Initiative/TAT), and TAT user documentation is available at [https://github.com/Trustmark-Initiative/TAT/wiki](https://github.com/Trustmark-Initiative/TAT/wiki).
+TAT source code is available at [https://github.com/Trustmark-Initiative/TAT](https://github.com/Trustmark-Initiative/tat), and TAT user documentation is available at [https://github.com/Trustmark-Initiative/TAT/wiki](https://github.com/Trustmark-Initiative/tat/wiki).
 
 ## How do I deploy the Trustmark Tools using the Trustmark Tools Deployer?
 

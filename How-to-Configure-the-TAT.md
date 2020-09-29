@@ -1,4 +1,4 @@
-### Step 3: Set the Configuration Parameters in Your ``tat_config.properties`` File
+### Set the Configuration Parameters in Your ``tat_config.properties`` File
 
 Go into your ``trustmark-tools-deploy/tat`` directory and open the ``tat_config.properties`` file in a text editor. This file contains a number of configuration parameters that you can set for your TAT instance, but the following parameters are most important to ensure that your TAT works properly.
 
@@ -19,7 +19,7 @@ Go into your ``trustmark-tools-deploy/tat`` directory and open the ``tat_config.
 * ``TBD`` - TBD
 
 
-### Step 4: Edit Your ``Dockerfile`` If Necessary
+### Edit Your ``Dockerfile`` If Necessary
 
 If you plan to host the TAT at a URL that DOES NOT include the path ``/tat/`` at the end of the URL, then you must update the ``Dockerfile`` to change the path location at which the TAT runs within Docker. If this condition applies to you, then go into your ``trustmark-tools-deploy/tat`` directory and open the file named ``Dockerfile`` in a text editor. Within that file, modify the following four lines so that the path in the ``tf.base.url`` parameter from your ``tat_config.properties`` file matches the sub-directory of ``webapps`` where the tool is posted. By default, all four of these paths are set to ``tat`` as indicated below.
 
@@ -28,7 +28,7 @@ If you plan to host the TAT at a URL that DOES NOT include the path ``/tat/`` at
     COPY ./images/banner.png /usr/local/tomcat/webapps/tat/assets/tmi-header-6c6f1a43dfc14aaab266274bdaac780b.png
     COPY ./images/favicon.ico /usr/local/tomcat/webapps/tat/
 
-### Step 5: Set Your TAT's Custom Banner Image and Favicon if Desired
+### Set Your TAT's Custom Banner Image and Favicon if Desired
 
 You may wish to configure your TAT with a custom banner image and/or a custom [Favicon](https://en.wikipedia.org/wiki/Favicon). To do this, go into your ``tat-deploy`` directory, find the ``images`` subdirectory, and replace the files in that directory named ``banner.png`` and/or ``favicon.ico`` with files containing a banner image and/or a Favicon that are suitable for your organization.
 

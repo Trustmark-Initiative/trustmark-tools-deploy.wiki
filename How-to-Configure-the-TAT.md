@@ -2,9 +2,9 @@
 
 Within the ``docker-compose.yml`` file there are Volumes specified that represent where the data created by the TAT will live.  For some of the Trustmark Tools, these volumes can be ephemeral and only need to exist when the tool is running, but the TAT data likely needs to persist across software versions as the data is meaningful beyond the single software instance.  In order to make this data persistent one needs to map the internal Docker volume to a persistent data source.  There are many ways to do this with docker, but the simplest way and easiest way to do it for small deploys is to simply map the data to the local filesystem.  Here is an example of how to update the Volumes section of the ``docker-compose.yml`` configuration to map the data to the local filesystem in a path of ``/opt/trustmarks/tat/``:
 
-> `volumes: 
->      - /opt/trustmarks/tat/files:/opt/tat/files
->      - /opt/trustmarks/tat/files:/opt/tat/lucene`
+    volumes: 
+      - /opt/trustmarks/tat/files:/opt/tat/files
+      - /opt/trustmarks/tat/files:/opt/tat/lucene`
 
 ### Set the Configuration Parameters in Your ``tat_config.properties`` File
 

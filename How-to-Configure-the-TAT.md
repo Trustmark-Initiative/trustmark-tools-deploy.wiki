@@ -4,7 +4,12 @@ Within the ``docker-compose.yml`` file there are Volumes specified that represen
 
     volumes: 
       - /opt/trustmarks/tat/files:/opt/tat/files
-      - /opt/trustmarks/tat/files:/opt/tat/lucene`
+      - /opt/trustmarks/tat/files:/opt/tat/lucene
+
+You also want to update the ``docker-compose.yml`` section for the TAT Database adding a volume mapper:
+
+    volumes:
+      - /opt/trustmarks/tat/db:/var/lib/mysql
 
 ### Set the Configuration Parameters in Your ``tat_config.properties`` File
 

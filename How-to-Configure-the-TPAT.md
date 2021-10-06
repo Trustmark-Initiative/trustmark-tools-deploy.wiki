@@ -10,7 +10,7 @@ Go into your ``trustmark-tools-deploy/tpat`` directory and open the ``tpat_confi
 
     > **TIP**: When deploying a TPAT in a private environment that only you can access, your choice of password matters very little. But if you are deploying a TPAT at a publicly accessible URL, then for security reasons, you MUST choose your password carefully. If your password is too short or easily guessable, then your TPAT could be at risk of a security breach.
 
-* ``tf.org.organization`` - This is the tool name that users will see on Web pages and within Web browser window titles when they access this TPAT. We recommend that you choose an appropriate name, e.g., "Agency X's TPAT" or something similar.
+* ``tf.org.tooltitle`` - This is the tool name that users will see on Web pages and within Web browser window titles when they access this TPAT. We recommend that you choose an appropriate name, e.g., "Agency X's TPAT" or something similar.
 
 * ``org.name`` - This is the name of your organization as it will appear in the trust policy artifacts that you publish.
 

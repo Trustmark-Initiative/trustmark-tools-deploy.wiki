@@ -30,7 +30,9 @@ Go into your ``trustmark-tools-deploy/tpat`` directory and open the ``tpat_confi
 
 * ``defaultVersion`` - This is the default artifact version number that will appear in the trust policy artifacts that you publish. We recommend that you use ``1.0``, but you can choose any value, including non-numeric values. Note that you can override the default artifact version number on a per-artifact basis for each artifact that you publish.
 
-* ``defaultNotes`` - This is the default _Notes_ content that will appear in the trust policy artifacts that you publish. Note that you can override this default content on a per-artifact basis for each artifact that you publish.
+* ``defaultTipNotes`` - This is the default _Notes_ content that will appear in the trust interoperability profile artifacts that you publish. Note that you can override this default content on a per-artifact basis for each artifact that you publish.
+
+* ``defaultTdNotes`` - This is the default _Notes_ content that will appear in the trustmark definition artifacts that you publish. Note that you can override this default content on a per-artifact basis for each artifact that you publish.
 
 * ``defaultIssuanceCriteria`` - This is the default _Issuance Criteria_ that will appear in the trustmark definition artifacts that you publish. Note that you can override this default content on a per-artifact basis for each trustmark definition that you publish. In most cases, we recommend that you set this value to ``yes(ALL)``.
 

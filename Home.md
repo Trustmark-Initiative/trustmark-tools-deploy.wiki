@@ -38,6 +38,10 @@ If you are unfamiliar with git or you would prefer not to use git, then you can 
  * [How to Configure the TPAT](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/wiki/How-to-Configure-the-TPAT)
  * [How to Configure the TAT](https://github.com/Trustmark-Initiative/trustmark-tools-deploy/wiki/How-to-Configure-the-TAT)
 
+> **TIP**: Each 2.0 tool requires configuring to be logged into via Open ID Connect, specifically via a Trustmark configured Keycloak server.  You will need to update the contents of the ``application.properties`` file for each application with the appropriate configuration URL for your Keycloak server, as well as the client name used for that tool, if it differs from the default values.
+
+> **TIP**: If you want to play with the framework and tools in a sandbox on a laptop, it's recommended you download the previous version of this deployer that deployed 1.* versions of the tools, as they can be configured to login via username/passwords configured inside config files.
+
 ### Step 4: Build Your Trustmark Tools Docker Images
 
 In a terminal window on your local machine, go into your ``trustmark-tools-deploy`` directory and run ``docker-compose build``.
